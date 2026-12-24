@@ -1,57 +1,70 @@
-# Hi, I’m Nitish Kumar Singh 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
+  <img src="./assets/profile-light.svg" alt="Hey, I’m Nitish Kumar Singh. I build financial reporting systems at Razorpay and work with PHP, SQL, and data pipelines." width="760">
+</picture>
 
-> **A CSV is the last page of a much longer story.**
+[**Work**](#what-i-work-on) · [**Contributions**](#contributions) · [**Activity**](#activity) · [**Stack**](#stack) · [**Profile repository**][profile-repo]
 
-I work on the backend of financial reporting. Give me two totals that disagree and I’ll happily follow them back through the queues, queries, and filters to find out where they parted ways.
+## What I work on
 
-## Explore my contributions
+A CSV is the last page of a much longer story. I work on the queues, queries, and data behind it.
 
-[**Open my GitHub contribution calendar ↗**][calendar]
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Financial reporting</strong><br>
+      I build reports merchants can reconcile and trace back to the source when two totals disagree.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Report pipelines</strong><br>
+      I work on what happens between requesting a report and getting the file, including retries and late data.
+    </td>
+  </tr>
+</table>
 
-On the calendar, click a day to see its activity. Shift-click a second day to select a range, or pick a year beside the activity timeline.
+## Contributions
 
-<details open>
-<summary><strong>Pull requests</strong></summary>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Pull requests</strong><br>
+      <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Anitishsingh-rzp&amp;type=pullrequests">Merged</a> ·
+      <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Anitishsingh-rzp&amp;type=pullrequests">Open</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Code reviews</strong><br>
+      <a href="https://github.com/search?q=is%3Apr+reviewed-by%3Anitishsingh-rzp&amp;type=pullrequests">PRs I reviewed</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Commits</strong><br>
+      <a href="https://github.com/search?q=author%3Anitishsingh-rzp&amp;type=commits">Commits on default branches</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Issues</strong><br>
+      <a href="https://github.com/search?q=is%3Aissue+author%3Anitishsingh-rzp&amp;type=issues">Issues I opened</a>
+    </td>
+  </tr>
+</table>
 
-- [Merged pull requests][merged-prs]
-- [Open pull requests][open-prs]
+Search results reflect the repositories you can access on GitHub.
 
-</details>
+## Activity
 
-<details>
-<summary><strong>Code reviews</strong></summary>
+<a href="https://github.com/nitishsingh-rzp?tab=overview">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+    <img src="./assets/activity-light.svg" alt="GitHub contribution snapshot. 1,301 contributions across 180 active days from 21 December 2025 to 24 December 2026." width="760">
+  </picture>
+</a>
 
-- [Pull requests I reviewed][reviews]
+[**Explore the live contribution calendar →**][calendar]
 
-</details>
+## Stack
 
-<details>
-<summary><strong>Commits and issues</strong></summary>
+`PHP` · `SQL` · `Laravel Lumen` · `MySQL` · `TiDB`
 
-- [Commits I authored on default branches][commits]
-- [Issues I opened][issues]
-
-</details>
-
-Search results reflect the repositories you have access to on GitHub.
-
-## Behind the download button
-
-```text
-Request ──▶ Queue ──▶ Query ──▶ Report
-```
-
-### What I want a reporting system to answer
-
-- **Where did this number come from?** Show me the source data, the filters, and the time window.
-- **Can I run it again?** A retry should finish the job without sending the same file twice.
-- **Where’s my report?** Give me a way to see what happened after someone clicked **Download**.
-
-My favorite debugging setup is a teammate, one concrete example, and a query short enough to read out loud.
-
+[profile-repo]: https://github.com/nitishsingh-rzp/nitishsingh-rzp
 [calendar]: https://github.com/nitishsingh-rzp?tab=overview
-[merged-prs]: https://github.com/search?q=is%3Apr+is%3Amerged+author%3Anitishsingh-rzp&type=pullrequests
-[open-prs]: https://github.com/search?q=is%3Apr+is%3Aopen+author%3Anitishsingh-rzp&type=pullrequests
-[reviews]: https://github.com/search?q=is%3Apr+reviewed-by%3Anitishsingh-rzp&type=pullrequests
-[commits]: https://github.com/search?q=author%3Anitishsingh-rzp&type=commits
-[issues]: https://github.com/search?q=is%3Aissue+author%3Anitishsingh-rzp&type=issues
+
