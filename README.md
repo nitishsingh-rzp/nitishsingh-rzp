@@ -1,7 +1,7 @@
 <div align="center">
   <!-- Animated Typing Header -->
   <a href="https://github.com/nitishsingh-rzp">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+YOUR_NAME+%F0%9F%91%8B;Building+scalable+software+%26+open+source;Check+out+my+live+commits+%26+PRs+below!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Nitish+Singh+%F0%9F%91%8B;Building+scalable+software+%26+open+source;Check+out+my+live+commits+%26+PRs+below!" alt="Typing SVG" />
   </a>
 
   <p>
@@ -15,7 +15,7 @@
 
 ## 🔥 Live Contribution Heatmap
 
-<!-- Interactive Snake Animation eating your contribution graph (Powered by GitHub Actions below) -->
+<!-- Interactive Snake Animation (Populates once the GitHub Action runs) -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nitishsingh-rzp/nitishsingh-rzp/output/github-contribution-grid-snake-dark.svg" />
@@ -36,13 +36,18 @@
 ## 📊 Stats & Pull Requests
 
 <div align="center">
-  <!-- Core Stats: Commits, PRs, Issues, Stars -->
+  <!-- Full Profile Summary (Commits, Repos, Stars, Activity) -->
   <a href="https://github.com/nitishsingh-rzp">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nitishsingh-rzp&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nitishsingh-rzp&theme=tokyonight" width="95%" />
   </a>
+  <br />
   <!-- Streak Stats -->
   <a href="https://github.com/nitishsingh-rzp">
     <img height="180em" src="https://streak-stats.demolab.com?user=nitishsingh-rzp&theme=tokyonight&hide_border=true" />
+  </a>
+  <!-- Core Stats Card -->
+  <a href="https://github.com/nitishsingh-rzp">
+    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nitishsingh-rzp&theme=tokyonight" />
   </a>
 </div>
 
@@ -50,12 +55,11 @@
 
 <!-- Interactive Expandable Drawers -->
 <details>
-  <summary><b>🔍 Click to expand: Detailed Breakdown (Languages & Trophies)</b></summary>
+  <summary><b>🔍 Click to expand: Detailed Breakdown (Languages & Productive Time)</b></summary>
   <br />
   <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitishsingh-rzp&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-    <br /><br />
-    <img src="https://github-profile-trophy.vercel.app/?username=nitishsingh-rzp&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nitishsingh-rzp&theme=tokyonight" alt="Repos per Language" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nitishsingh-rzp&theme=tokyonight" alt="Most Commit Language" />
   </div>
 </details>
 
